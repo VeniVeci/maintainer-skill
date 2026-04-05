@@ -1,0 +1,6 @@
+Please add a regression test before we merge this.
+This changes public behavior and needs either a deprecation path or a stronger rationale.
+Nit: can we use a clearer name here?
+I don't think this justifies adding a new dependency.
+This PR is doing too many things at once. Please split the refactor from the bug fix.
+Can you include the user-facing docs update in the same PR?

@@ -1,0 +1,5 @@
+Thanks for the report. Please provide a minimal reproduction.
+Closing this as duplicate; let's keep discussion in the original issue.
+If this is a feature request, please explain the use case first.
+I would rather keep the current API unless we have a migration story.
+This seems reasonable, but tests and docs need to come with the change.

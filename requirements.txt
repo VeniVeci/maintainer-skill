@@ -1,0 +1,2 @@
+# No hard dependencies for the current skeleton.
+# Everything runs on the Python standard library.

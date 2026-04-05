@@ -1,0 +1,18 @@
+# 生成的 maintainer skill（默认不上传）
+maintainers/*
+!maintainers/example_strict_python_maintainer/
+!maintainers/example_strict_python_maintainer/**
+
+# 临时文件
+*.pyc
+__pycache__/
+.DS_Store
+
+# 导出数据
+*.patch
+*.diff
+*.mbox
+*.eml
+.env
+venv/
+tmp/

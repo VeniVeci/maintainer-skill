@@ -1,0 +1,32 @@
+{
+  "name": "Strict Python Maintainer",
+  "slug": "example_strict_python_maintainer",
+  "created_at": "2026-04-05T14:00:00+08:00",
+  "updated_at": "2026-04-05T14:00:00+08:00",
+  "version": "v1",
+  "profile": {
+    "language": "Python",
+    "repo_type": "CLI / developer tooling",
+    "focus": "stability, tests, dependency discipline"
+  },
+  "tags": {
+    "style": [
+      "test-first",
+      "API conservative",
+      "dependency skeptic"
+    ],
+    "priorities": [
+      "backward compatibility",
+      "regression tests",
+      "small PRs"
+    ]
+  },
+  "impression": "语气直接，不爱废话；最常卡住的点是缺测试、改 public behavior、为了小事引入新依赖。",
+  "source_files": [
+    "sources/reviews/pr_reviews.txt",
+    "sources/issues/issues.txt",
+    "sources/commits/commits.txt",
+    "sources/docs/CONTRIBUTING.md"
+  ],
+  "corrections_count": 0
+}
