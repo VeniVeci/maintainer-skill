@@ -179,12 +179,3 @@ maintainer-skill/
 - 用途：演示 review playbook 和 maintainer persona 是如何组合工作的
 
 这个样例是**合成 maintainer**，不是对某个真实开源作者的人格复刻。
-
----
-
-## 为什么这个方向更适合 GitHub
-
-1. 公开 review 语料天然丰富，容易做样例和截图传播
-2. 安全边界清晰，不涉及私人关系数据
-3. 对开源贡献者真的有用，不只是整活
-4. “在发 PR 前先被 maintainer 骂一遍”这个钩子非常直观
